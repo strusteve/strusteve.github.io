@@ -10,12 +10,31 @@ I'm a PhD student at the Institute for Astronomy, University of Edinburgh, super
 Alongside the science, I write open-source tools for modelling galaxy light profiles; see [Software](/software/).
 
 <figure class="fields">
-  <div class="row">
-    <img src="/images/uds.png" alt="JWST mosaic of the UDS field" style="flex:1.29">
-    <img src="/images/cosmos.png" alt="JWST mosaic of the COSMOS field" style="flex:0.61">
-    <img src="/images/goods-s.png" alt="JWST mosaic of the JADES GOODS-South field" style="flex:1.01">
+  <div class="tiles">
+    <div class="tile"><img src="/images/uds.jpg" alt="JWST close-up of the UDS field"><span>UDS</span></div>
+    <div class="tile"><img src="/images/cosmos.jpg" alt="JWST close-up of the COSMOS field"><span>COSMOS</span></div>
+    <div class="tile"><img src="/images/goods-s.jpg" alt="JWST close-up of the JADES GOODS-South field"><span>GOODS-S</span></div>
   </div>
-  <figcaption>JWST imaging of the UDS, COSMOS and JADES GOODS-South fields.</figcaption>
+  <figcaption>Close-ups of JWST imaging in the UDS, COSMOS and JADES GOODS-South fields. Almost every point of light is a distant galaxy.</figcaption>
 </figure>
+
+<script>
+// Magnifying-glass lens over each field tile (mouse/pen only).
+document.querySelectorAll('.tile').forEach(function (tile) {
+  if (!window.matchMedia('(hover: hover)').matches) return;
+  var img = tile.querySelector('img'), lens = document.createElement('div'), zoom = 3;
+  lens.className = 'lens';
+  lens.style.backgroundImage = 'url(' + img.src + ')';
+  tile.appendChild(lens);
+  tile.classList.add('has-lens');
+  tile.addEventListener('mousemove', function (e) {
+    var r = tile.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+    lens.style.left = x + 'px';
+    lens.style.top = y + 'px';
+    lens.style.backgroundSize = (r.width * zoom) + 'px ' + (r.height * zoom) + 'px';
+    lens.style.backgroundPosition = (lens.offsetWidth / 2 - x * zoom) + 'px ' + (lens.offsetHeight / 2 - y * zoom) + 'px';
+  });
+});
+</script>
 
 I grew up in the countryside around Edinburgh and expect to finish my PhD in 2028.

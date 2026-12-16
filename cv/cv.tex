@@ -1,7 +1,11 @@
 \documentclass[10pt,a4paper]{article}
 \usepackage[a4paper,margin=1.9cm,top=1.6cm,bottom=1.6cm]{geometry}
-\usepackage[default,semibold]{sourcesanspro}
-\usepackage[T1]{fontenc}
+% Build with LuaLaTeX: OpenType fonts print reliably on macOS (Type 1 fonts do not)
+\usepackage{fontspec}
+\setmainfont{SourceSansPro}[Extension=.otf, UprightFont=*-Regular, BoldFont=*-Semibold,
+  ItalicFont=*-RegularIt, BoldItalicFont=*-SemiboldIt]
+\setsansfont{SourceSansPro}[Extension=.otf, UprightFont=*-Regular, BoldFont=*-Semibold,
+  ItalicFont=*-RegularIt, BoldItalicFont=*-SemiboldIt]
 \usepackage{xcolor}
 \usepackage[hidelinks]{hyperref}
 \usepackage{tabularx}
