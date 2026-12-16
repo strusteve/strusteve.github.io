@@ -1,0 +1,74 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[a4paper,margin=1.9cm,top=1.6cm,bottom=1.6cm]{geometry}
+\usepackage[default,semibold]{sourcesanspro}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\definecolor{accent}{HTML}{B4532A}
+\definecolor{muted}{HTML}{6A6E76}
+\hypersetup{colorlinks=true,urlcolor=accent}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\linespread{1.08}
+
+% Section heading: coloured caps label followed by a hairline rule
+\titleformat{\section}{\color{accent}\sffamily\bfseries\small}{}{0pt}
+  {\MakeUppercase}[\vspace{-9pt}{\color{accent!35}\rule{\textwidth}{0.5pt}}]
+\titlespacing*{\section}{0pt}{11pt}{5pt}
+
+% \entry{date}{title}{detail}: grey date column, title, muted detail line
+\newcommand{\entry}[3]{\noindent
+  \makebox[2.1cm][r]{\color{muted}\small #1}\hspace{14pt}%
+  \parbox[t]{\dimexpr\textwidth-2.1cm-14pt}{\raggedright\textbf{#2}\\{\color{muted}#3}}\par\vspace{5pt}}
+\newcommand{\tag}[1]{{\footnotesize\color{accent}\textsc{#1}}\ \ }
+
+\begin{document}
+
+\begin{minipage}[b]{0.55\textwidth}
+  {\fontsize{26}{28}\selectfont\bfseries Struan Stevenson}\\[4pt]
+  {\large\color{muted} PhD Student in Astrophysics}
+\end{minipage}\hfill
+\begin{minipage}[b]{0.42\textwidth}\raggedleft\small
+  Institute for Astronomy, University of Edinburgh\\
+  Royal Observatory Edinburgh, EH9 3HJ, UK\\
+  \href{mailto:struan.stevenson@ed.ac.uk}{struan.stevenson@ed.ac.uk}\\
+  \href{https://strusteve.github.io}{strusteve.github.io}
+\end{minipage}
+
+\vspace{4pt}
+
+\section*{Education}
+\entry{2024 -- now}{PhD Astrophysics, University of Edinburgh}{Supervisor: Dr Adam Carnall \textbullet\ Funded by a UKRI Frontier Research Guarantee Grant (EP/Y037065/1)}
+\entry{2019 -- 2024}{MPhys Astrophysics, University of Edinburgh}{First class honours}
+\entry{2013 -- 2019}{Biggar High School}{Advanced Highers: 3 As \textbullet\ Highers: 5 As \textbullet\ including Physics, Maths and Chemistry}
+
+\section*{Publications}
+\entry{2026}{PRIMER and JADES reveal an abundance of massive quiescent galaxies at 2\,<\,\textit{z}\,<\,5}{\textbf{Stevenson} et al. 2026, MNRAS, 545 \textbullet\ \href{https://ui.adsabs.harvard.edu/abs/2026MNRAS.545f2087S/abstract}{NASA ADS}}
+
+\section*{Conference presentations}
+\entry{Mar 2026}{\tag{poster}The First Billion Years of the Universe: Five Questions in Five Days}{Aspen Center for Physics, Aspen, USA}
+\entry{Jan 2026}{\tag{talk}The Growth of Galaxies in the Early Universe XI: The Physics of Early Galaxies}{Sexten Center for Astrophysics, Sesto, Italy}
+\entry{Jan 2026}{\tag{talk}High-redshift Galaxy Formation at the Interface between Observations and Simulations}{International Astronomy Conference, Munnar, Kerala, India}
+\entry{Jun 2025}{\tag{talk}IAU Symposium 396: Massive Galaxies Across the Universe}{Naples, Italy}
+\entry{May 2025}{\tag{talk}CFC2025: The Formation of the Earliest Cosmic Structures}{Cosmic Frontier Center, University of Texas at Austin, USA}
+\entry{May 2025}{\tag{talk}JWST EXCELS Collaboration Meeting}{Isle of Skye, UK}
+
+\section*{Schools}
+\entry{Jan 2025}{\tag{poster}54th Saas-Fee Advanced Course: Galaxies and Black Holes in the First Billion Years}{Saas-Fee, Switzerland}
+\entry{Oct 2024}{XXXV Canary Islands Winter School: Baryonic Cycle Across Space \& Time}{Instituto de Astrof\'isica de Canarias, Tenerife, Spain}
+\entry{Sep 2024}{STFC Introduction to Astronomy Summer School}{Keele University, UK}
+
+\section*{Teaching}
+\entry{2024 -- now}{Teaching Assistant, University of Edinburgh}{Computer Modelling \textbullet\ Computer Simulation \textbullet\ Discovering Astronomy \textbullet\ The Dark Universe \textbullet\ Observational Astronomy}
+
+\section*{Awards}
+\entry{2020, 2021}{Merit Awards, University of Edinburgh}{Awarded in first and second year}
+
+\section*{Software}
+\entry{2025}{Mimical}{Python software for intensity modelling of multiply-imaged objects \textbullet\ \href{https://github.com/strusteve/mimical}{github.com/strusteve/mimical}}
+
+\vfill
+{\footnotesize\color{muted} Last updated \today}
+\end{document}

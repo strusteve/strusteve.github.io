@@ -17,10 +17,11 @@ nav:
   - { title: Research, url: / }
   - { title: Publications, url: /publications/ }
   - { title: Software, url: /software/ }
+  - { title: CV, url: /cv/cv.pdf }
 
 markdown: kramdown
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
 
-exclude: [README.md, Gemfile, Gemfile.lock, vendor]
+exclude: [cv/cv.tex, README.md, Gemfile, Gemfile.lock, vendor]
