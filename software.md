@@ -8,7 +8,7 @@ permalink: /software/
   <li class="item no-thumb">
     <div>
       <h4><a href="https://github.com/strusteve/mimical">Mimical</a></h4>
-      <p>Intensity modelling for multiply-imaged objects.</p>
+      <p>Bayesian multi-band light-profile fitting for galaxies: fit Sérsic models across many filters at once, with nested or NUTS sampling and GPU support.</p>
       <p class="tags" style="margin-top:8px"><a href="https://github.com/strusteve/mimical">GitHub</a></p>
     </div>
   </li>
