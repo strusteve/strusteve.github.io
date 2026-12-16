@@ -22,7 +22,7 @@ Alongside the science, I write open-source tools for modelling galaxy light prof
 // Magnifying-glass lens over each field tile (mouse/pen only).
 document.querySelectorAll('.tile').forEach(function (tile) {
   if (!window.matchMedia('(hover: hover)').matches) return;
-  var img = tile.querySelector('img'), lens = document.createElement('div'), zoom = 3;
+  var img = tile.querySelector('img'), lens = document.createElement('div'), zoom = 5;
   lens.className = 'lens';
   lens.style.backgroundImage = 'url(' + img.src + ')';
   tile.appendChild(lens);
