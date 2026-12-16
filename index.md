@@ -1,14 +1,17 @@
 ---
-layout: home
+layout: default
+title: Research
 ---
 
-<img src="/images/alligan.jpg" alt="Banner image" style="width:100%;">
+<p class="lede">I study how the most massive galaxies in the Universe formed, and why they stopped forming stars so early.</p>
 
-<div style="text-align:center; margin-top: 30px;">
-    <img src="/images/headshot.png" width="250" height="250" alt="Headshot" style="border-radius: 50%; border: 3px solid #eee; box-shadow: 0 4px 10px rgba(0,0,0,0.15);">
-    <h1>Struan Stevenson</h1>
-    <h2>PhD Student | Astrophysics</h2>
-    <p style="margin-top: 25px;">
-        Welcome to my homepage. Explore my research, publications, projects, and interests - both professional and personal.
-    </p>
-</div>
+I'm a PhD student at the Institute for Astronomy, University of Edinburgh, supervised by Dr. Adam Carnall. My work uses deep imaging and spectroscopy from the *James Webb Space Telescope* and the *Atacama Large Millimeter/submillimeter Array* (ALMA) to find and characterise massive quiescent galaxies in the first few billion years of cosmic history.
+
+Alongside the science, I write open-source tools for modelling galaxy spectra and light profiles; see [Software](/software/).
+
+<figure>
+  <img src="/images/uds.jpg" alt="JWST mosaic of the UDS field">
+  <figcaption>JWST imaging of the UKIDSS Ultra Deep Survey (UDS) field.</figcaption>
+</figure>
+
+I grew up in the countryside around Edinburgh and expect to finish my PhD in 2028.

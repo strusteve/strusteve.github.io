@@ -1,58 +1,26 @@
-# Site-wide settings
-# ------------------
-
 title: Struan Stevenson
-
-author:
-  name: Struan Stevenson
-  email: struan.stevenson@ed.ac.uk
-
-description: PhD Student in Astrophysics at the University of Edinburgh. Research, publications, and projects.
+description: PhD student in astrophysics at the University of Edinburgh, studying massive galaxies with JWST and ALMA.
 url: "https://strusteve.github.io"
 baseurl: ""
+author:
+  name: Struan Stevenson
 
-theme: minima
+role: PhD Student, Astrophysics
+affiliation: Institute for Astronomy, University of Edinburgh
+
+links:
+  github: https://github.com/strusteve
+  orcid: https://orcid.org/0000-0001-5642-752X
+  ads: "https://ui.adsabs.harvard.edu/search/q=author%3A%22Stevenson%2C%20Struan%22&sort=date%20desc%2C%20bibcode%20desc"
+
+nav:
+  - { title: Research, url: / }
+  - { title: Publications, url: /publications/ }
+  - { title: Software, url: /software/ }
+
 markdown: kramdown
 plugins:
-  - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
 
-
-sass:
-  quiet_deps: true
-  silence_deprecations: [import]
-
-minima:
-  # Minima skin selection. Available skins are:
-  #   Available skins:
-  #     * classic            Default, light color scheme.
-  #     * dark               Dark variant of the classic skin.
-  #     * auto               Adaptive skin based on the default classic and dark skins.
-  #     * solarized-light    Light variant of solarized color scheme.
-  #     * solarized-dark     Dark variant of solarized color scheme.
-  #     * solarized          Adaptive skin for solarized color scheme skins.
-  skin: classic
-
-  # Specific pages for site navigation.
-  #   If you wish to link only specific pages in the site-navigation, use this and list
-  #   the `path` property (as represented via Liquid) of the pages in the order they
-  #   should be rendered.
-  nav_pages:
-    - about.md
-    - publications.md
-    - cv.md
-
-  # Set to `true` to show excerpts on the homepage.
-  show_excerpts: false
-
-  social_links:
-    - title: Github profile
-      icon: github
-      url: "https://github.com/strusteve"
-    - title: Orcid profile
-      icon: orcid
-      url: "https://orcid.org/my-orcid?orcid=0000-0001-5642-752X"
-
-  
-#google_analytics: G-NNNNNNNNNN  
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]
