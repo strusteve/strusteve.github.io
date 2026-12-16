@@ -1,5 +1,6 @@
 ---
 layout: default
+description: Open-source astronomy software by Struan Stevenson, including Mimical for Bayesian multi-band galaxy light-profile fitting.
 title: Software
 permalink: /software/
 ---

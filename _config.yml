@@ -1,5 +1,16 @@
 title: Struan Stevenson
-description: PhD student in astrophysics at the University of Edinburgh, studying massive galaxies with JWST and ALMA.
+tagline: Astrophysics PhD Student, University of Edinburgh
+description: Struan Stevenson is an astrophysics PhD student at the University of Edinburgh studying the formation of massive quiescent galaxies with JWST and ALMA.
+locale: en_GB
+defaults:
+  - scope: { path: "" }
+    values:
+      image: /images/headshot.png
+social:
+  name: Struan Stevenson
+  links:
+    - https://github.com/strusteve
+    - https://orcid.org/0000-0001-5642-752X
 url: "https://strusteve.github.io"
 baseurl: ""
 author:

@@ -1,5 +1,6 @@
 ---
 layout: default
+description: Publications by Struan Stevenson on massive quiescent galaxies at high redshift, including PRIMER and JADES JWST results.
 title: Publications
 permalink: /publications/
 ---

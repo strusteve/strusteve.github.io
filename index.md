@@ -1,6 +1,5 @@
 ---
 layout: default
-title: Research
 ---
 
 <p class="lede">I study how the most massive galaxies in the Universe formed, and why they stopped forming stars so early.</p>
@@ -11,9 +10,9 @@ Alongside the science, I write open-source tools for modelling galaxy light prof
 
 <figure class="fields">
   <div class="tiles">
-    <div class="tile"><img src="/images/uds.jpg" alt="JWST close-up of the UDS field"><span>UDS</span></div>
-    <div class="tile"><img src="/images/cosmos.jpg" alt="JWST close-up of the COSMOS field"><span>COSMOS</span></div>
-    <div class="tile"><img src="/images/goods-s.jpg" alt="JWST close-up of the JADES GOODS-South field"><span>GOODS-S</span></div>
+    <div class="tile"><img src="/images/uds.jpg" width="720" height="720" loading="lazy" alt="JWST close-up of the UDS field"><span>UDS</span></div>
+    <div class="tile"><img src="/images/cosmos.jpg" width="720" height="720" loading="lazy" alt="JWST close-up of the COSMOS field"><span>COSMOS</span></div>
+    <div class="tile"><img src="/images/goods-s.jpg" width="720" height="720" loading="lazy" alt="JWST close-up of the JADES GOODS-South field"><span>GOODS-S</span></div>
   </div>
   <figcaption>Close-ups of JWST imaging in the UDS, COSMOS and JADES GOODS-South fields. Almost every point of light is a distant galaxy.</figcaption>
 </figure>
